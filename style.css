@@ -1,0 +1,17 @@
+.kart {
+    width: 1400px;
+    height: 1000px;
+    border: 2px solid black;
+    display: flex;
+    justify-content: start;
+    align-items: start;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.rel {
+    width: 150px;
+    height: 150px;
+    border: 2px solid red;
+    font-size: 60px;
+}
